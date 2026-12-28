@@ -536,7 +536,7 @@ def handle_updates():
                 f"الإشارات قيد المتابعة: {open_count}")
                 
                 
-            send_message(chat_id, build_report())
+        
         elif text_in.startswith("/scan"):
         
             send_message(chat_id, "بدأ فحص دفعة من الأسواق...")
