@@ -536,7 +536,10 @@ def handle_updates():
                 f"الإشارات قيد المتابعة: {open_count}")
         elif text_in.startswith("/report") or text_in in ("تقرير", "التقرير"):
             send_message(chat_id, build_report())
+                    elif text_in.startswith("/report") or text_in in ("تقرير", "التقرير"):
+            send_message(chat_id, build_report())
         elif text_in.startswith("/scan"):
+        
             send_message(chat_id, "بدأ فحص دفعة من الأسواق...")
             run_scan_batch()
             send_message(chat_id, "انتهى فحص الدفعة.")
