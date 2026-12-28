@@ -534,7 +534,8 @@ def handle_updates():
             send_message(chat_id,
                 f"البوت يعمل.\nالمشتركون: {len(state['subscribers'])}\n"
                 f"الإشارات قيد المتابعة: {open_count}")
-        elif text_in.startswith("/report") or text_in in ("تقرير", "التقرير"):
+                elif text_in.startswith("/report") or text_in in ("تقرير", "التقرير"):
+            send_message(chat_id, build_report())
             send_message(chat_id, build_report())
                     elif text_in.startswith("/report") or text_in in ("تقرير", "التقرير"):
             send_message(chat_id, build_report())
